@@ -1,0 +1,63 @@
+:root {
+  --background: #f6f8f7;
+  --foreground: #18211d;
+  --card: #ffffff;
+  --card-foreground: #18211d;
+  --muted: #f3f5f4;
+  --muted-foreground: #66726c;
+  --border: #e3e7e5;
+  --input: #d9e0dc;
+  --primary: #1f6a54;
+  --primary-hover: #195a48;
+  --primary-foreground: #ffffff;
+  --accent: #edf5f2;
+  --accent-foreground: #184f40;
+  --ring: #1f6a54;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-be-vietnam), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #dcebe6;
+  color: #163d33;
+}
